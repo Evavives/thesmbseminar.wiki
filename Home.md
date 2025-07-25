@@ -1,4 +1,4 @@
-![image](https://github.com/Evavives/thesmbseminar/blob/4a40180c720b4ebf7e3f2745383f7538ff819292/images/Header.png) <br>
+![image](https://github.com/Evavives/thesmbseminar/blob/main/images/Header.png) <br>
 
 
 <b>Welcome to the Social & Moral Brain Seminar !</b> <br>
