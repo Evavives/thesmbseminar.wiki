@@ -11,6 +11,6 @@ On site, you can recognize us by our badge with a pink background.<br>
 
 Have a great time ! <br>
 
-The organizing team <br>
+The organizing team (at the venue!)<br>
 ![image](https://github.com/Evavives/thesmbseminar/blob/main/images/Team.jpg) <br>
 From left to right: Mathias, Yulong, Eva, and Kai
